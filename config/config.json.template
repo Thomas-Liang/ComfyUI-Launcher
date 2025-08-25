@@ -1,0 +1,21 @@
+{
+  "urls": {
+    "python": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip",
+    "git": "https://github.com/git-for-windows/git/releases/download/v2.42.0.windows.2/PortableGit-2.42.0.2-64-bit.7z.exe",
+    "comfyui": "https://github.com/comfyanonymous/ComfyUI/archive/refs/heads/master.zip"
+  },
+  "settings": {
+    "auto_install_torch": true,
+    "torch_variant": "cpu",
+    "host": "127.0.0.1",
+    "port": 8188,
+    "auto_open_browser": true
+  },
+  "paths": {
+    "python_dir": "tools/python",
+    "git_dir": "tools/git",
+    "comfyui_dir": "ComfyUI",
+    "logs_dir": "logs",
+    "backups_dir": "backups"
+  }
+}
